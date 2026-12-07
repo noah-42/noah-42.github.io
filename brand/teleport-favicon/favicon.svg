@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <style>
+    .outer { stroke: #1e3a8a; }
+    .inner { stroke: #2563eb; }
+    .strut { stroke: #3b82f6; }
+    @media (prefers-color-scheme: dark) {
+      .outer { stroke: #f8fafc; }
+      .inner { stroke: #93c5fd; }
+      .strut { stroke: #cbd5e1; }
+    }
+  </style>
+  <g stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Connecting hypercube struts -->
+    <g class="strut" stroke-width="2.6">
+      <line x1="8" y1="20" x2="22" y2="25"/>
+      <line x1="20" y1="9" x2="26" y2="20"/>
+      <line x1="56" y1="9" x2="45" y2="20"/>
+      <line x1="56" y1="45" x2="45" y2="40"/>
+      <line x1="44" y1="55" x2="41" y2="44"/>
+      <line x1="8" y1="55" x2="22" y2="44"/>
+    </g>
+    <!-- Inner nested cube -->
+    <g class="inner" stroke-width="3">
+      <rect x="22" y="25" width="19" height="19"/>
+      <polyline points="22,25 26,20 45,20 45,40 41,44"/>
+    </g>
+    <!-- Outer perspective cube (Nested Hypercube Wireframe) -->
+    <polygon class="outer" points="8,20 20,9 56,9 56,45 44,55 8,55"/>
+  </g>
+</svg>
